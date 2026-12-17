@@ -1,3 +1,9 @@
+# v2.2.2
+## 12/17/2026
+
+1. [](#bugfix)
+    * Fixed three page blueprints that strict YAML parsing rejects: an unquoted colon in the item image placeholder, and duplicate keys in the blog and modular text blueprints
+
 # v2.2.1
 ## 01/15/2021
 
